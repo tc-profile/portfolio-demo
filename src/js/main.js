@@ -20,6 +20,10 @@
   // so content is never permanently invisible if something fails.
   document.documentElement.classList.add("js");
 
+  // Declared up here (not with `let` further down) because revealObserve() is
+  // invoked early — during project rendering — before its later position runs.
+  let io = null;
+
   /* -------------------- Year -------------------- */
   const yearEl = $("#year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
@@ -166,7 +170,6 @@
   }
 
   /* -------------------- Reveal on scroll -------------------- */
-  let io;
   function revealObserve() {
     if (!("IntersectionObserver" in window)) {
       $$("[data-reveal]").forEach((n) => n.classList.add("is-visible"));
