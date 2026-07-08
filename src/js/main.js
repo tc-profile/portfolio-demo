@@ -16,14 +16,6 @@
   const esc = (s) =>
     String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 
-  // Flag that JS is active — CSS only hides [data-reveal] when this is set,
-  // so content is never permanently invisible if something fails.
-  document.documentElement.classList.add("js");
-
-  // Declared up here (not with `let` further down) because revealObserve() is
-  // invoked early — during project rendering — before its later position runs.
-  let io = null;
-
   /* -------------------- Year -------------------- */
   const yearEl = $("#year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
@@ -113,7 +105,6 @@
           card.setAttribute("data-reveal", "");
           cards.appendChild(card);
         });
-      revealObserve();
     };
 
     if (filters) {
@@ -169,43 +160,10 @@
     });
   }
 
-  /* -------------------- Reveal on scroll -------------------- */
-  function revealObserve() {
-    if (!("IntersectionObserver" in window)) {
-      $$("[data-reveal]").forEach((n) => n.classList.add("is-visible"));
-      return;
-    }
-    if (!io) {
-      io = new IntersectionObserver(
-        (entries) => {
-          entries.forEach((e) => {
-            if (e.isIntersecting) {
-              e.target.classList.add("is-visible");
-              io.unobserve(e.target);
-            }
-          });
-        },
-        { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
-      );
-    }
-    $$("[data-reveal]:not(.is-visible)").forEach((n) => io.observe(n));
-  }
-  revealObserve();
-
-  // Reveal anything already in (or near) the viewport immediately, so the top
-  // of the page is never left blank waiting on the IntersectionObserver.
-  const revealInView = () => {
-    const vh = window.innerHeight || document.documentElement.clientHeight;
-    $$("[data-reveal]:not(.is-visible)").forEach((n) => {
-      if (n.getBoundingClientRect().top < vh * 0.95) n.classList.add("is-visible");
-    });
-  };
-  revealInView();
-  requestAnimationFrame(revealInView);
-
-  // Hard failsafe — independent of the load event AND the observer. Guarantees
-  // content is never permanently hidden, even if either mechanism misfires.
-  setTimeout(() => $$("[data-reveal]:not(.is-visible)").forEach((n) => n.classList.add("is-visible")), 1800);
+  /* -------------------- Reveal animation --------------------
+     Handled entirely in CSS (a pure @keyframes entrance on [data-reveal]).
+     Content is visible by default and never depends on JS to un-hide it,
+     so a script hiccup can never blank the page. */
 
   /* -------------------- Count-up stats -------------------- */
   const counters = $$(".stat__num");
