@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset="1" stop-color="#141c36"/>
+    </linearGradient>
+    <linearGradient id="grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6ea8ff"/>
+      <stop offset="1" stop-color="#a970ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1050" cy="120" r="260" fill="#a970ff" opacity="0.15"/>
+  <circle cx="140" cy="540" r="240" fill="#6ea8ff" opacity="0.15"/>
+  <text x="90" y="270" font-family="Sora, sans-serif" font-size="76" font-weight="800" fill="#eaf0ff">Alex Rivera</text>
+  <text x="92" y="340" font-family="Inter, sans-serif" font-size="40" font-weight="700" fill="url(#grad)">Data &amp; AI Leader</text>
+  <text x="92" y="405" font-family="Inter, sans-serif" font-size="26" fill="#9aa7c7">Turning data into decisions, and AI into impact.</text>
+  <rect x="92" y="450" width="220" height="6" rx="3" fill="url(#grad)"/>
+</svg>

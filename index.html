@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tim Chowdary — Data & AI Leader. Building intelligent, data-driven organizations. 15+ years turning data into strategy, products, and measurable business impact." />
+  <meta name="author" content="Tim Chowdary" />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Open Graph / social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tim Chowdary — Data & AI Leader" />
+  <meta property="og:description" content="Building intelligent, data-driven organizations. 15+ years of leadership across ML, analytics, and enterprise AI." />
+  <meta property="og:image" content="assets/img/og-cover.svg" />
+
+  <title>Tim Chowdary — Data &amp; AI Leader</title>
+
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Animated background layer -->
+  <div class="bg-aurora" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="container nav__inner">
+      <a href="#top" class="brand" aria-label="Tim Chowdary home">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="30" height="30">
+            <defs>
+              <linearGradient id="g-brand" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#6ea8ff"/>
+                <stop offset="1" stop-color="#a970ff"/>
+              </linearGradient>
+            </defs>
+            <rect x="1" y="1" width="30" height="30" rx="9" fill="none" stroke="url(#g-brand)" stroke-width="1.6"/>
+            <path d="M9 22 L16 9 L23 22 M12 18 H20" fill="none" stroke="url(#g-brand)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand__name">Tim Chowdary</span>
+      </a>
+
+      <nav class="nav__links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Work</a>
+        <a href="#speaking">Speaking</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <a class="btn btn--ghost" href="resume/index.html">Résumé</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="nav__mobile" id="navMobile" aria-label="Mobile">
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Work</a>
+      <a href="#speaking">Speaking</a>
+      <a href="#contact">Contact</a>
+      <a class="btn btn--primary" href="resume/index.html">View Résumé</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__inner">
+        <div class="hero__copy" data-reveal>
+          <span class="pill">
+            <span class="pill__dot"></span> Available for advisory &amp; board roles
+          </span>
+          <h1 class="hero__title">
+            Turning <span class="grad-text">data</span> into
+            <span class="grad-text">decisions</span>,
+            and <span class="grad-text">AI</span> into impact.
+          </h1>
+          <p class="hero__lead">
+            I'm <strong>Tim Chowdary</strong>, a Data &amp; AI leader with 15+ years building
+            machine-learning platforms, analytics organizations, and responsible AI products
+            that move revenue, cut cost, and earn trust.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#projects">
+              Explore my work
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#contact">Get in touch</a>
+          </div>
+
+          <ul class="hero__stats" aria-label="Career highlights">
+            <li><span class="stat__num" data-count="15" data-suffix="+">0</span><span class="stat__label">Years in data &amp; AI</span></li>
+            <li><span class="stat__num" data-count="120" data-suffix="M+" data-prefix="$">0</span><span class="stat__label">Revenue influenced</span></li>
+            <li><span class="stat__num" data-count="40" data-suffix="+">0</span><span class="stat__label">ML models in production</span></li>
+            <li><span class="stat__num" data-count="60" data-suffix="">0</span><span class="stat__label">People led &amp; mentored</span></li>
+          </ul>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <div class="portrait-card">
+            <div class="portrait-card__glow" aria-hidden="true"></div>
+            <div class="portrait">
+              <!-- Monogram avatar placeholder — replace with assets/img/portrait.jpg -->
+              <svg viewBox="0 0 200 200" width="100%" height="100%" role="img" aria-label="Portrait of Tim Chowdary">
+                <defs>
+                  <linearGradient id="g-portrait" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#eef2fb"/>
+                    <stop offset="1" stop-color="#dbe4f7"/>
+                  </linearGradient>
+                  <linearGradient id="g-mono" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#6ea8ff"/>
+                    <stop offset="1" stop-color="#a970ff"/>
+                  </linearGradient>
+                </defs>
+                <rect width="200" height="200" fill="url(#g-portrait)"/>
+                <text x="100" y="128" text-anchor="middle" font-family="Sora, sans-serif" font-size="84" font-weight="800" fill="url(#g-mono)">TC</text>
+              </svg>
+            </div>
+            <div class="portrait-card__meta">
+              <div class="pcm__row"><span class="pcm__k">Role</span><span class="pcm__v">Chief Data &amp; AI Officer</span></div>
+              <div class="pcm__row"><span class="pcm__k">Based in</span><span class="pcm__v">San Francisco · Remote</span></div>
+              <div class="pcm__row"><span class="pcm__k">Focus</span><span class="pcm__v">Enterprise AI · MLOps · Strategy</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trusted-by logo strip -->
+      <div class="container">
+        <div class="logo-strip" data-reveal>
+          <span class="logo-strip__label">Leadership &amp; advisory across</span>
+          <div class="logo-strip__track" id="logoStrip"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <div class="container about">
+        <div class="about__intro" data-reveal>
+          <p class="eyebrow">01 — About</p>
+          <h2 class="section__title">A builder of teams, platforms, and trust.</h2>
+        </div>
+        <div class="about__body">
+          <div class="about__lead" data-reveal>
+            <p>
+              I help organizations become genuinely data-driven — not by chasing hype, but by pairing
+              rigorous engineering with a clear line of sight to business value. My work spans the full
+              arc: shaping strategy in the boardroom, standing up modern data platforms, shipping
+              production ML, and building the teams and governance that keep it all trustworthy.
+            </p>
+            <p>
+              I've led functions from zero-to-one at high-growth startups and modernized century-old
+              enterprises. Whatever the stage, my north star is the same: <strong>durable value,
+              delivered responsibly.</strong>
+            </p>
+          </div>
+          <ul class="about__cards">
+            <li class="mini-card" data-reveal>
+              <span class="mini-card__icon">🧭</span>
+              <h3>Strategy &amp; Vision</h3>
+              <p>Translate ambiguous business goals into pragmatic data &amp; AI roadmaps with measurable ROI.</p>
+            </li>
+            <li class="mini-card" data-reveal>
+              <span class="mini-card__icon">⚙️</span>
+              <h3>Platforms at Scale</h3>
+              <p>Modern lakehouse, streaming, and MLOps foundations that teams actually want to build on.</p>
+            </li>
+            <li class="mini-card" data-reveal>
+              <span class="mini-card__icon">🛡️</span>
+              <h3>Responsible AI</h3>
+              <p>Governance, model risk, and fairness practices that pass audit and earn customer trust.</p>
+            </li>
+            <li class="mini-card" data-reveal>
+              <span class="mini-card__icon">🌱</span>
+              <h3>People &amp; Culture</h3>
+              <p>Hire, grow, and retain high-performing, inclusive teams of engineers and scientists.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERTISE ============ -->
+    <section id="expertise" class="section section--alt">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">02 — Expertise</p>
+          <h2 class="section__title">From first principles to production.</h2>
+          <p class="section__sub">A stack I can lead from the whiteboard to the on-call rotation.</p>
+        </div>
+
+        <div class="expertise-grid" id="expertiseGrid"></div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">03 — Experience</p>
+          <h2 class="section__title">A track record of compounding impact.</h2>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS / WORK ============ -->
+    <section id="projects" class="section section--alt">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">04 — Selected Work</p>
+          <h2 class="section__title">Outcomes I'm proud of.</h2>
+          <p class="section__sub">A sample of initiatives — engineered end to end, measured in business terms.</p>
+        </div>
+
+        <div class="filters" id="projectFilters" role="tablist" aria-label="Filter work by domain"></div>
+        <div class="cards" id="projectCards"></div>
+      </div>
+    </section>
+
+    <!-- ============ SPEAKING / PUBLICATIONS ============ -->
+    <section id="speaking" class="section">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">05 — Speaking &amp; Writing</p>
+          <h2 class="section__title">Sharing what I learn.</h2>
+          <p class="section__sub">Keynotes, panels, and essays on data strategy and applied AI.</p>
+        </div>
+        <div class="speaking" id="speakingList"></div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__head" data-reveal>
+          <p class="eyebrow">06 — Endorsements</p>
+          <h2 class="section__title">What colleagues say.</h2>
+        </div>
+        <div class="quotes" id="quotes"></div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact-card" data-reveal>
+          <div class="contact-card__glow" aria-hidden="true"></div>
+          <div class="contact-card__copy">
+            <p class="eyebrow">07 — Contact</p>
+            <h2 class="section__title">Let's build something intelligent.</h2>
+            <p class="section__sub">
+              Advisory, fractional leadership, speaking, or just comparing notes on AI —
+              I'd love to hear from you.
+            </p>
+            <div class="contact-links">
+              <a class="contact-links__item" href="mailto:tim.chowdary@gmail.com">
+                <span class="cli__icon">✉️</span>
+                <span><strong>Email</strong><br/>tim.chowdary@gmail.com</span>
+              </a>
+              <a class="contact-links__item" href="https://www.linkedin.com" target="_blank" rel="noopener">
+                <span class="cli__icon">in</span>
+                <span><strong>LinkedIn</strong><br/>/in/timchowdary</span>
+              </a>
+              <a class="contact-links__item" href="https://github.com" target="_blank" rel="noopener">
+                <span class="cli__icon">⌨︎</span>
+                <span><strong>GitHub</strong><br/>@timchowdary</span>
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="field">
+              <label for="cf-name">Name</label>
+              <input id="cf-name" name="name" type="text" autocomplete="name" required placeholder="Jane Doe" />
+            </div>
+            <div class="field">
+              <label for="cf-email">Email</label>
+              <input id="cf-email" name="email" type="email" autocomplete="email" required placeholder="jane@company.com" />
+            </div>
+            <div class="field">
+              <label for="cf-msg">How can I help?</label>
+              <textarea id="cf-msg" name="message" rows="4" required placeholder="Tell me about your team, your data, and where you'd like to go."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              Send message
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12l16-8-6 16-2-6-8-2z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </button>
+            <p class="contact-form__note" id="formNote" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__name">Tim Chowdary</span>
+        <p>Data &amp; AI Leader — building intelligent, responsible organizations.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#projects">Work</a>
+        <a href="resume/index.html">Résumé</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <p class="footer__legal">© <span id="year"></span> Tim Chowdary. Crafted with care. <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="src/data/portfolio.js"></script>
+  <script src="src/js/main.js"></script>
+</body>
+</html>
