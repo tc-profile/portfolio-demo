@@ -189,10 +189,20 @@
   }
   revealObserve();
 
-  // Failsafe: force-reveal anything still hidden shortly after load.
-  window.addEventListener("load", () => {
-    setTimeout(() => $$("[data-reveal]:not(.is-visible)").forEach((n) => n.classList.add("is-visible")), 1200);
-  });
+  // Reveal anything already in (or near) the viewport immediately, so the top
+  // of the page is never left blank waiting on the IntersectionObserver.
+  const revealInView = () => {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    $$("[data-reveal]:not(.is-visible)").forEach((n) => {
+      if (n.getBoundingClientRect().top < vh * 0.95) n.classList.add("is-visible");
+    });
+  };
+  revealInView();
+  requestAnimationFrame(revealInView);
+
+  // Hard failsafe — independent of the load event AND the observer. Guarantees
+  // content is never permanently hidden, even if either mechanism misfires.
+  setTimeout(() => $$("[data-reveal]:not(.is-visible)").forEach((n) => n.classList.add("is-visible")), 1800);
 
   /* -------------------- Count-up stats -------------------- */
   const counters = $$(".stat__num");
